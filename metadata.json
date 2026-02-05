@@ -1,0 +1,8 @@
+{
+  "name": "Parham Gourmet Shop & CRM",
+  "description": "Premium fruit shop with integrated Admin Dashboard, Customer Data Center, and AI Business Insights powered by Gemini Pro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
